@@ -93,10 +93,12 @@ export default function GameLevel() {
       if (soundEnabled) playSound('move');
       const result = await executeMove(direction);
       if (result.reachedHome) {
+        // The completion effect below may already have reported this round.
+        const reported = celebrated.current;
         celebrated.current = true;
         const stars = calculateStars(gameState.code.length + 1);
         setEarnedStars(stars);
-        report('round_done', Math.round((stars / 3) * 100));
+        if (!reported) report('round_done', Math.round((stars / 3) * 100));
         completeLevel(level.id, stars);
         if (soundEnabled) playSound('celebrate');
         triggerConfetti();
