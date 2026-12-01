@@ -1,12 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Skolappar">
-  <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#8a40ff"/>
-      <stop offset="1" stop-color="#602db8"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" rx="18" fill="url(#g)"/>
-  <text x="32" y="43" text-anchor="middle" font-family="Inter, system-ui, sans-serif"
-        font-size="34" font-weight="800" fill="#fff">K</text>
-  <circle cx="47.5" cy="16.5" r="4.6" fill="#faf7f2" fill-opacity="0.92"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#7c3aed"/>
+  <circle cx="24" cy="21" r="8.5" fill="#faf7f2"/>
+  <circle cx="40" cy="21" r="8.5" fill="#faf7f2"/>
+  <circle cx="32" cy="36" r="15.5" fill="#faf7f2"/>
+  <circle cx="26.5" cy="33.5" r="2.4" fill="#7c3aed"/>
+  <circle cx="37.5" cy="33.5" r="2.4" fill="#7c3aed"/>
+  <circle cx="32" cy="41" r="2.2" fill="#f2a6c0"/>
 </svg>
