@@ -43,14 +43,15 @@ const Index = () => {
     <div className="min-h-dvh bg-gradient-to-b from-primary/20 via-background to-secondary/20 flex flex-col items-center justify-center p-6 overflow-hidden">
       {/* Floating decorations */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
-        <Star className="absolute top-[10%] left-[15%] w-8 h-8 text-accent animate-float opacity-60" style={{ animationDelay: '0s' }} />
+        <Star className="absolute top-[10%] left-[35%] md:left-[15%] w-8 h-8 text-accent animate-float opacity-60" style={{ animationDelay: '0s' }} />
         <Sparkles className="absolute top-[20%] right-[20%] w-10 h-10 text-primary animate-float opacity-50" style={{ animationDelay: '0.5s' }} />
         <Code className="absolute bottom-[25%] left-[10%] w-12 h-12 text-secondary-foreground/30 animate-float" style={{ animationDelay: '1s' }} />
         <Star className="absolute bottom-[15%] right-[15%] w-6 h-6 text-accent animate-float opacity-70" style={{ animationDelay: '1.5s' }} />
       </div>
 
       {/* Main content */}
-      <div className="relative z-10 max-w-md w-full text-center space-y-8">
+      {/* pt-20 on phones: the 80 px nearest Kotten's corner stay empty */}
+      <div className="relative z-10 max-w-md w-full text-center space-y-8 pt-20 md:pt-0">
         {/* Title */}
         <div className="space-y-2 animate-bounce-in">
           <h1 className="text-4xl md:text-6xl font-bold text-primary drop-shadow-lg">
