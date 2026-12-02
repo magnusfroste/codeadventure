@@ -19,8 +19,8 @@ export default function AdventureMap() {
   return (
     <div className="min-h-dvh bg-gradient-to-b from-background via-secondary/10 to-background p-4 md:p-6">
       <div className="max-w-4xl mx-auto space-y-8">
-        {/* Header */}
-        <div className="text-center space-y-4">
+        {/* Header (on a phone it starts below Skolappar's Kotten in the top-left corner) */}
+        <div className="text-center space-y-4 pt-[72px] sm:pt-0">
           <h1 className="text-4xl md:text-5xl font-bold text-primary">
             🎮 Kodäventyret
           </h1>

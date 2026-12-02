@@ -206,6 +206,8 @@ export default function ScratchEditor() {
                 onClick={() => navigate('/map')}
                 variant="ghost"
                 className="rounded-xl touch-target"
+                // starts right of Skolappar's Kotten home button in the top-left corner (80 × 80 px)
+                style={{ marginLeft: 'calc(72px + env(safe-area-inset-left))' }}
               >
                 <ArrowLeft className="w-6 h-6 mr-2" />
                 Tillbaka
